@@ -190,7 +190,6 @@
 ## android 
 
 - [theothernt/AerialViews](https://github.com/theothernt/AerialViews) - A screensaver for Android TV devices including Google TV, Nvidia Shield, and Fire TV. Inspired by Apple TV's video screensaver.
-- [tanujnotes/Supernova](https://github.com/tanujnotes/Supernova) - Open source alternative to Nova launcher. No network permission.
 - [00-Evan/shattered-pixel-dungeon](https://github.com/00-Evan/shattered-pixel-dungeon) - Shattered Pixel Dungeon is an open-source traditional roguelike dungeon crawler with randomized levels and enemies, and hundreds of items to collect and use. It's based on the source code of Pixel Dun
 - [Automattic/pocket-casts-android](https://github.com/Automattic/pocket-casts-android) - Pocket Casts Android 🎧
 - [sickcodes/dock-droid](https://github.com/sickcodes/dock-droid) - Docker Android - Run QEMU Android in a Docker! X11 Forwarding! CI/CD for Android!
@@ -204,7 +203,7 @@
 
 ## android-app 
 
-- [tanujnotes/Supernova](https://github.com/tanujnotes/Supernova) - Open source alternative to Nova launcher. No network permission.
+- [tanujnotes/Supernova](https://github.com/tanujnotes/Supernova) - Open source alternative to Nova launcher.
 
 ## ansible 
 
@@ -432,6 +431,7 @@
 
 ## esp32 
 
+- [rosenrot00/emporiavue](https://github.com/rosenrot00/emporiavue) - ESPHome component for local Emporia Vue energy monitoring with Vue 2 and Vue 3 support.
 - [taikun114/SwitchBot-Plug-Mini-for-ESPHome](https://github.com/taikun114/SwitchBot-Plug-Mini-for-ESPHome) - Using SwitchBot Plug Mini in ESPHome
 - [OMOTE-Community/OMOTE-Firmware](https://github.com/OMOTE-Community/OMOTE-Firmware) - Open Source Remote - Firmware
 
@@ -547,6 +547,7 @@
 
 ## home-assistant 
 
+- [rosenrot00/emporiavue](https://github.com/rosenrot00/emporiavue) - ESPHome component for local Emporia Vue energy monitoring with Vue 2 and Vue 3 support.
 - [jjarboe01/TECO-HA-AddOn](https://github.com/jjarboe01/TECO-HA-AddOn) - Tampa Electric (TECO) billing, usage, cost & service-period data in Home Assistant — daily-kWh Energy Dashboard, sidebar billing dashboard, and a never-purged multi-year bill archive.
 - [taikun114/SwitchBot-Plug-Mini-for-ESPHome](https://github.com/taikun114/SwitchBot-Plug-Mini-for-ESPHome) - Using SwitchBot Plug Mini in ESPHome
 - [SecKatie/ha-wyzeapi](https://github.com/SecKatie/ha-wyzeapi) - Home Assistant Integration for Wyze devices.
@@ -759,6 +760,8 @@
 
 ## others 
 
+- [Satsuoni/DeDRM_tools](https://github.com/Satsuoni/DeDRM_tools) - DeDRM tools for ebooks
+- [therezor/CardPuterZeroOS](https://github.com/therezor/CardPuterZeroOS) - The CardputerZero OS it should have shipped with. Faster, private, a cleaner UI and more features. Fully compatible with CardputerZero apps.
 - [zacharydenton/boko](https://github.com/zacharydenton/boko) - Fast EPUB → KFX / AZW3 / MOBI converter in Rust
 - [microsoftgraph/msgraph-sdk-typescript](https://github.com/microsoftgraph/msgraph-sdk-typescript) - 
 - [CardputerZero/pi-gen](https://github.com/CardputerZero/pi-gen) - Tool used to create the official Raspberry Pi OS images
