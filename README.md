@@ -83,6 +83,7 @@
 
 ## C++ 
 
+- [rosenrot00/emporiavue](https://github.com/rosenrot00/emporiavue) - ESPHome component for local Emporia Vue energy monitoring with Vue 2 and Vue 3 support.
 - [bradmcnally/letterboard](https://github.com/bradmcnally/letterboard) - 
 - [bradmcnally/beepbotdx](https://github.com/bradmcnally/beepbotdx) - A tiny sampler and sequencer for the M5Stack Cardputer ADV/Zero
 - [pixop/video-compare](https://github.com/pixop/video-compare) - Split-screen video comparison tool using FFmpeg and SDL2
@@ -220,7 +221,7 @@
 ## Kotlin 
 
 - [theothernt/AerialViews](https://github.com/theothernt/AerialViews) - A screensaver for Android TV devices including Google TV, Nvidia Shield, and Fire TV. Inspired by Apple TV's video screensaver.
-- [tanujnotes/Supernova](https://github.com/tanujnotes/Supernova) - Open source alternative to Nova launcher. No network permission.
+- [tanujnotes/Supernova](https://github.com/tanujnotes/Supernova) - Open source alternative to Nova launcher.
 - [oliexdev/openScale](https://github.com/oliexdev/openScale) - Open-source weight and body metrics tracker, with support for Bluetooth scales
 - [Automattic/pocket-casts-android](https://github.com/Automattic/pocket-casts-android) - Pocket Casts Android 🎧
 - [mattttvaughn/chronicle](https://github.com/mattttvaughn/chronicle) - 
@@ -305,6 +306,7 @@
 
 ## Python 
 
+- [Satsuoni/DeDRM_tools](https://github.com/Satsuoni/DeDRM_tools) - DeDRM tools for ebooks
 - [jjarboe01/TECO-HA-AddOn](https://github.com/jjarboe01/TECO-HA-AddOn) - Tampa Electric (TECO) billing, usage, cost & service-period data in Home Assistant — daily-kWh Energy Dashboard, sidebar billing dashboard, and a never-purged multi-year bill archive.
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - The agent that grows with you
 - [mealie-recipes/mealie](https://github.com/mealie-recipes/mealie) - Mealie is a self hosted recipe manager and meal planner with a RestAPI backend and a reactive frontend application built in Vue for a pleasant user experience for the whole family. Easily add recipes 
@@ -356,6 +358,7 @@
 
 ## Rust 
 
+- [therezor/CardPuterZeroOS](https://github.com/therezor/CardPuterZeroOS) - The CardputerZero OS it should have shipped with. Faster, private, a cleaner UI and more features. Fully compatible with CardputerZero apps.
 - [zacharydenton/boko](https://github.com/zacharydenton/boko) - Fast EPUB → KFX / AZW3 / MOBI converter in Rust
 - [cjpais/Handy](https://github.com/cjpais/Handy) - A free, open source, and extensible speech-to-text application that works completely offline.
 - [Newspicel/sdrmm](https://github.com/Newspicel/sdrmm) - modular, client–server software-defined radio
