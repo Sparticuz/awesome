@@ -140,7 +140,6 @@
 - [skills](#skills)
 - [software](#software)
 - [sql](#sql)
-- [static-site-generator](#static-site-generator)
 - [statistics](#statistics)
 - [svelte](#svelte)
 - [tailwind](#tailwind)
@@ -551,6 +550,7 @@
 
 ## home-assistant 
 
+- [HuskerMinion/techo5-dot](https://github.com/HuskerMinion/techo5-dot) - Linux firmware for the Echo Dot (2nd gen): no Fire OS, no Alexa. A local Home Assistant voice satellite with all seven mics, Bluetooth speaker mode, signed A/B updates and SSH.
 - [rosenrot00/emporiavue](https://github.com/rosenrot00/emporiavue) - ESPHome component for local Emporia Vue energy monitoring with Vue 2 and Vue 3 support.
 - [jjarboe01/TECO-HA-AddOn](https://github.com/jjarboe01/TECO-HA-AddOn) - Tampa Electric (TECO) billing, usage, cost & service-period data in Home Assistant — daily-kWh Energy Dashboard, sidebar billing dashboard, and a never-purged multi-year bill archive.
 - [taikun114/SwitchBot-Plug-Mini-for-ESPHome](https://github.com/taikun114/SwitchBot-Plug-Mini-for-ESPHome) - Using SwitchBot Plug Mini in ESPHome
@@ -643,6 +643,7 @@
 
 ## linux 
 
+- [HuskerMinion/techo5-dot](https://github.com/HuskerMinion/techo5-dot) - Linux firmware for the Echo Dot (2nd gen): no Fire OS, no Alexa. A local Home Assistant voice satellite with all seven mics, Bluetooth speaker mode, signed A/B updates and SSH.
 - [AkuchiS/Yap](https://github.com/AkuchiS/Yap) - Free, offline voice dictation for macOS, Windows & Linux — hold a key, speak, and your words appear at the cursor. Local Whisper, learns your vocabulary, no subscription. A Wispr Flow alternative.
 - [SFTtech/openage](https://github.com/SFTtech/openage) - Clone of the Age of Empires II engine 🚀
 - [JustEnoughLinuxOS/distribution](https://github.com/JustEnoughLinuxOS/distribution) - Home of the JELOS Linux distribution.
@@ -963,6 +964,7 @@
 
 ## privacy 
 
+- [HuskerMinion/techo5-dot](https://github.com/HuskerMinion/techo5-dot) - Linux firmware for the Echo Dot (2nd gen): no Fire OS, no Alexa. A local Home Assistant voice satellite with all seven mics, Bluetooth speaker mode, signed A/B updates and SSH.
 - [AkuchiS/Yap](https://github.com/AkuchiS/Yap) - Free, offline voice dictation for macOS, Windows & Linux — hold a key, speak, and your words appear at the cursor. Local Whisper, learns your vocabulary, no subscription. A Wispr Flow alternative.
 
 ## productivity 
@@ -1092,10 +1094,6 @@
 ## sql 
 
 - [skeema/skeema](https://github.com/skeema/skeema) - Declarative pure-SQL schema management for MySQL and MariaDB
-
-## static-site-generator 
-
-- [jekyll/jekyll](https://github.com/jekyll/jekyll) - :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby
 
 ## statistics 
 
