@@ -220,7 +220,7 @@
 ## Kotlin 
 
 - [theothernt/AerialViews](https://github.com/theothernt/AerialViews) - A screensaver for Android TV devices including Google TV, Nvidia Shield, and Fire TV. Inspired by Apple TV's video screensaver.
-- [tanujnotes/Supernova](https://github.com/tanujnotes/Supernova) - Infinitely customisable Android launcher.
+- [tanujnotes/Supernova](https://github.com/tanujnotes/Supernova) - Supernova is now Super Launcher. Infinitely customisable Android homescreen. Open source alternative to Nova Launcher.
 - [oliexdev/openScale](https://github.com/oliexdev/openScale) - Open-source weight and body metrics tracker, with support for Bluetooth scales
 - [Automattic/pocket-casts-android](https://github.com/Automattic/pocket-casts-android) - Pocket Casts Android 🎧
 - [mattttvaughn/chronicle](https://github.com/mattttvaughn/chronicle) - 
