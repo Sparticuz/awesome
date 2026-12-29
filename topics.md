@@ -190,7 +190,7 @@
 ## android 
 
 - [theothernt/AerialViews](https://github.com/theothernt/AerialViews) - A screensaver for Android TV devices including Google TV, Nvidia Shield, and Fire TV. Inspired by Apple TV's video screensaver.
-- [tanujnotes/Supernova](https://github.com/tanujnotes/Supernova) - Infinitely customisable Android launcher.
+- [tanujnotes/Supernova](https://github.com/tanujnotes/Supernova) - Supernova is now Super Launcher. Infinitely customisable Android homescreen. Open source alternative to Nova Launcher.
 - [00-Evan/shattered-pixel-dungeon](https://github.com/00-Evan/shattered-pixel-dungeon) - Shattered Pixel Dungeon is an open-source traditional roguelike dungeon crawler with randomized levels and enemies, and hundreds of items to collect and use. It's based on the source code of Pixel Dun
 - [Automattic/pocket-casts-android](https://github.com/Automattic/pocket-casts-android) - Pocket Casts Android 🎧
 - [sickcodes/dock-droid](https://github.com/sickcodes/dock-droid) - Docker Android - Run QEMU Android in a Docker! X11 Forwarding! CI/CD for Android!
