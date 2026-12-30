@@ -46,6 +46,7 @@
 
 ## C 
 
+- [jeff-strutb/chronotrigger](https://github.com/jeff-strutb/chronotrigger) - Chrono Trigger: bit-exact decompilation
 - [amadvance/snapraid-daemon](https://github.com/amadvance/snapraid-daemon) - A lightweight daemon for SnapRAID featuring a REST API, job scheduler, and web interface
 - [Borchev/esp32-usb-nut-server](https://github.com/Borchev/esp32-usb-nut-server) - NUT Server that runs on an ESP32S2/ESP32S3 with generic support for USB-HID UPS models
 - [wiidev/usbloadergx](https://github.com/wiidev/usbloadergx) - This version of USB Loader GX supersedes the SourceForge version, which was last updated in 2019.
