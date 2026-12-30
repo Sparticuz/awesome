@@ -762,6 +762,7 @@
 
 ## others 
 
+- [jeff-strutb/chronotrigger](https://github.com/jeff-strutb/chronotrigger) - Chrono Trigger: bit-exact decompilation
 - [alexheretic/ab-av1](https://github.com/alexheretic/ab-av1) - AV1 re-encoding using ffmpeg, svt-av1 & vmaf.
 - [Satsuoni/DeDRM_tools](https://github.com/Satsuoni/DeDRM_tools) - DeDRM tools for ebooks
 - [therezor/CardPuterZeroOS](https://github.com/therezor/CardPuterZeroOS) - The CardputerZero OS it should have shipped with. Faster, private, a cleaner UI and more features. Fully compatible with CardputerZero apps.
